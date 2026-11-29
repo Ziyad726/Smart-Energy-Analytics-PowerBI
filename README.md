@@ -1,5 +1,7 @@
 # Smart Energy Analytics | Power BI
+## Dashboard Preview
 
+![Power BI Dashboard](Screenshot%202026-11-29%20140553.png)
 ## Project Overview
 An interactive Power BI dashboard designed to analyze energy consumption patterns, monitor peak load risks, and explore energy efficiency indicators.
 
